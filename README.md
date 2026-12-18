@@ -30,6 +30,10 @@ All of it is standard arithmetic. The script reproduces it from first principles
 - Scoring is blind, and a second, independent implementation re-scores each result.
 - Nulls and failures are kept on record. Withdrawn claims stay in the record, marked as withdrawn.
 
+## Skyrme instrument
+
+`skyrme/` holds the Skyrme-model code and its controls (calibration at the physical pion mass, engine accuracy against the exact hedgehog). See `skyrme/README.md`. Results computed with it are not yet here.
+
 ## What is not here
 
-The model, the calibration of the nucleus instrument and its results, and the working record. The nucleus work is still in progress. Its results will be added here once they have been checked, with the same commitment scheme.
+The model, the results of the nucleus instrument, and the working record. The nucleus work is still in progress. Its results will be added here once they have been checked, with the same commitment scheme.
